@@ -5,8 +5,9 @@ HTML y CSS simples, sin frameworks. Cloudflare Pages publica solo lo que llega a
 ## Cómo se trabaja
 - Los cambios se hacen en la rama `borrador`. Cloudflare arma una dirección de prueba;
   Matias la mira en el celular. Solo cuando dice "subilo" se pasa a `main` (sale en vivo).
-- Cada página vive en su carpeta: `genesis/index.html` es `/genesis`.
-- PDFs de regalo en `descargas/` (máx. 25 MB). Videos en YouTube o Bunny, nunca acá.
+- Lo que se publica vive en `public/`: `public/programa/index.html` es `/programa`.
+- `wrangler.jsonc` le dice a Cloudflare qué carpeta publicar. No tocarlo sin motivo.
+- PDFs de regalo en `public/descargas/` (máx. 25 MB). Videos en YouTube o Bunny, nunca acá.
 - Imágenes propias, del banco común o generadas. Nada bajado sin licencia.
 
 ## Reglas
