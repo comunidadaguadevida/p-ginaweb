@@ -2,6 +2,8 @@
   // Configuracion de Cloudflare: la web es solo archivos estaticos dentro de public/
   "name": "p-ginaweb",
   "compatibility_date": "2026-12-01",
+  // Versiones de prueba por rama (borrador): https://developers.cloudflare.com/workers/previews/
+  "previews": {},
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
