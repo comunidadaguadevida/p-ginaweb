@@ -1,0 +1,122 @@
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/CormorantGaramond-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url('../fonts/CormorantGaramond-500-italic.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/Inter-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/Inter-600-normal.woff2') format('woff2')}
+
+:root{
+  --abismo:#082A36;
+  --mar:#0B3442;
+  --marea:#15606B;
+  --espuma:#F5FAFA;
+  --aqua:#DDF0F1;
+  --aqua-2:#B9E0E3;
+  --tinta:#0B3442;
+  --tinta-suave:#3D6470;
+  --sobre-mar:#E8F4F5;
+  --sobre-mar-suave:#B4D3D8;
+  --error:#9B2C2C;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --r:14px;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scrollbar-color:var(--marea) var(--aqua)}
+body{margin:0;font-family:var(--sans);font-size:1.0625rem;line-height:1.6;color:var(--tinta);background:var(--espuma)}
+::selection{background:var(--aqua-2);color:var(--abismo)}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--aqua-2);outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%}
+
+/* --- Bienvenida: agua profunda --- */
+.mar{
+  position:relative;color:var(--sobre-mar);
+  background:
+    radial-gradient(120% 80% at 85% 0%, rgba(127,211,214,.16), transparent 60%),
+    linear-gradient(170deg,var(--abismo) 0%,var(--mar) 45%,var(--marea) 100%);
+  padding:clamp(2.5rem,7vw,5rem) clamp(1.25rem,6vw,4.5rem) clamp(4.5rem,10vw,7rem);
+}
+.mar ::selection{background:var(--sobre-mar);color:var(--abismo)}
+.mar :focus-visible{outline-color:var(--sobre-mar)}
+.gota{display:block;width:clamp(88px,22vw,128px);height:auto;margin:0 0 clamp(1.5rem,4vh,2.25rem) -6px}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.9rem,9.5vw,5.6rem);line-height:.98;letter-spacing:-.015em;margin:0;color:#fff;text-wrap:balance}
+.bienvenida{font-family:var(--serif);font-style:italic;font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.1;margin:.35em 0 0;color:var(--sobre-mar)}
+.manifiesto{max-width:34rem;margin:clamp(1.75rem,4vh,2.5rem) 0 0;font-size:clamp(1.05rem,2.4vw,1.2rem);color:var(--sobre-mar)}
+.manifiesto p{margin:0 0 .75em}
+.manifiesto .frecuencia{font-family:var(--serif);font-style:italic;font-size:1.45em;line-height:1.25;color:#fff;margin-top:.6em}
+.ir-regalo{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.5rem;padding:.95rem 1.4rem;border-radius:999px;background:var(--espuma);color:var(--mar);font-weight:600;text-decoration:none;box-shadow:0 10px 28px -12px rgba(0,0,0,.55);transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s}
+.ir-regalo:hover{transform:translateY(-2px);box-shadow:0 16px 32px -14px rgba(0,0,0,.6)}
+.ir-regalo svg{width:18px;height:18px}
+
+/* la ola: el unico ornamento */
+.ola{position:absolute;left:0;right:0;bottom:-1px;height:clamp(42px,7vw,80px);overflow:hidden;pointer-events:none}
+.ola svg{position:absolute;bottom:0;width:200%;height:100%;animation:deriva 26s linear infinite}
+.ola-v{display:none}
+.ola .frente{fill:var(--espuma)}
+.ola .linea{fill:none;stroke:rgba(232,244,245,.35);stroke-width:1.2}
+@keyframes deriva{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ola svg{animation:none}.ir-regalo{transition:none}}
+
+/* --- El regalo: agua clara --- */
+.regalo{padding:clamp(2.5rem,6vw,4rem) clamp(1.25rem,6vw,4.5rem) clamp(3rem,7vw,5rem)}
+.regalo-inner{display:grid;gap:clamp(1.25rem,3vw,1.75rem);max-width:40rem}
+.regalo-cabeza{display:grid;grid-template-columns:clamp(92px,26vw,132px) 1fr;gap:clamp(1rem,4vw,1.75rem);align-items:center}
+.tapa{width:100%;height:auto;border-radius:10px;box-shadow:0 24px 40px -22px rgba(8,42,54,.6),0 2px 6px rgba(8,42,54,.12);transform:rotate(-2deg)}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,5.5vw,2.8rem);line-height:1.05;margin:0 0 .5rem;color:var(--mar);text-wrap:balance}
+.regalo-texto>p{margin:0 0 1.25rem;color:var(--tinta-suave);max-width:36rem}
+.regalo-texto b{color:var(--tinta);font-weight:600}
+
+form{display:grid;gap:1rem;max-width:30rem}
+label{display:grid;gap:.35rem;font-size:.95rem;font-weight:600;color:var(--tinta)}
+input[type=text],input[type=email]{font:inherit;font-weight:400;color:var(--tinta);background:#fff;border:1.5px solid var(--aqua-2);border-radius:10px;padding:.85rem 1rem;caret-color:var(--marea);transition:border-color .2s}
+input[type=text]:hover,input[type=email]:hover{border-color:var(--marea)}
+input::placeholder{color:#527380}
+input[aria-invalid=true]{border-color:var(--error)}
+fieldset{border:0;margin:0;padding:0}
+legend{font-size:.95rem;font-weight:600;margin-bottom:.5rem}
+legend span{font-weight:400;color:var(--tinta-suave)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chip span{display:inline-block;padding:.5rem .9rem;border-radius:999px;border:1.5px solid var(--aqua-2);background:#fff;font-size:.92rem;font-weight:400;color:var(--tinta);transition:background .2s,border-color .2s,color .2s}
+.chip input:hover+span{border-color:var(--marea)}
+.chip input:checked+span{background:var(--mar);border-color:var(--mar);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--aqua-2);outline-offset:2px}
+.consent{display:flex;gap:.65rem;align-items:flex-start;font-weight:400;font-size:.9rem;color:var(--tinta-suave);line-height:1.45}
+.consent input{width:1.15rem;height:1.15rem;margin:.15rem 0 0;accent-color:var(--mar);flex:none}
+.enviar{font:inherit;font-weight:600;font-size:1.05rem;color:#fff;background:var(--mar);border:0;border-radius:999px;padding:1rem 1.5rem;cursor:pointer;box-shadow:0 12px 24px -14px rgba(8,42,54,.8);transition:background .2s,transform .25s cubic-bezier(.16,1,.3,1)}
+.enviar:hover{background:var(--marea);transform:translateY(-1px)}
+.enviar[disabled]{opacity:.6;cursor:progress;transform:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.estado{min-height:1.5em;margin:0;font-size:.95rem}
+.estado.error{color:var(--error)}
+.gracias{display:none;background:var(--aqua);border-radius:var(--r);padding:1.25rem 1.4rem;max-width:30rem}
+.gracias h3{font-family:var(--serif);font-weight:500;font-size:1.7rem;margin:0 0 .35rem;color:var(--mar)}
+.gracias p{margin:0;color:var(--tinta)}
+.listo form{display:none}
+.listo .gracias{display:block}
+
+/* --- Redes --- */
+.redes{padding:0 clamp(1.25rem,6vw,4.5rem) clamp(2.5rem,6vw,4rem)}
+.redes h2{font-size:clamp(1.6rem,4vw,2rem)}
+.redes ul{list-style:none;display:flex;flex-wrap:wrap;gap:.75rem;margin:.75rem 0 0;padding:0}
+.redes a{display:inline-flex;align-items:center;gap:.55rem;padding:.75rem 1.1rem;border-radius:999px;background:#fff;border:1.5px solid var(--aqua-2);text-decoration:none;font-weight:600;font-size:.95rem;transition:border-color .2s,background .2s}
+.redes a:hover{border-color:var(--marea);background:var(--aqua)}
+.redes svg{width:20px;height:20px;stroke:var(--mar);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+footer{border-top:1px solid var(--aqua-2);padding:1.5rem clamp(1.25rem,6vw,4.5rem) 2rem;font-size:.88rem;color:var(--tinta-suave);display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between}
+
+/* --- Escritorio: el regalo atracado a la derecha --- */
+@media (min-width:960px){
+  .pagina{display:grid;grid-template-columns:minmax(0,1fr) minmax(480px,1fr);min-height:100vh}
+  .mar{position:sticky;top:0;height:100vh;padding-bottom:clamp(3rem,6vw,5rem);display:flex;flex-direction:column}
+  .mar .contenido{margin-block:auto}
+  .ola-h{display:none}
+  .ola-v{display:block;top:0;bottom:0;left:auto;right:-1px;width:clamp(42px,4vw,64px);height:auto}
+  .ola-v svg{width:100%;height:200%;bottom:auto;top:0;animation-name:deriva-v}
+  .ir-regalo{display:none}
+  .lado{display:flex;flex-direction:column;background:var(--espuma)}
+  .regalo{padding-top:clamp(2.5rem,6vh,4rem);flex:1}
+  footer{flex-direction:column}
+}
+@keyframes deriva-v{to{transform:translateY(-50%)}}

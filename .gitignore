@@ -5,3 +5,7 @@ desktop.ini
 *.local.*
 node_modules/
 borradores-privados/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/config.local.json
