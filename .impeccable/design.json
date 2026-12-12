@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T21:57:00.319095+00:00",
+  "title": "Design System: Comunidad Agua de Vida",
+  "extensions": {
+    "colorMeta": {
+      "abismo": {
+        "role": "primary",
+        "displayName": "Abyss",
+        "canonical": "#082A36",
+        "tonalRamp": [
+          "#020D10",
+          "#04151B",
+          "#061D26",
+          "#072631",
+          "#39555E",
+          "#778A90",
+          "#B5BFC3",
+          "#E6EAEB"
+        ]
+      },
+      "mar": {
+        "role": "primary",
+        "displayName": "Deep Marine",
+        "canonical": "#0B3442",
+        "tonalRamp": [
+          "#031014",
+          "#061A21",
+          "#08242E",
+          "#0A2F3B",
+          "#3C5D68",
+          "#798F97",
+          "#B6C2C6",
+          "#E7EBEC"
+        ]
+      },
+      "marea": {
+        "role": "primary",
+        "displayName": "Tide Teal",
+        "canonical": "#15606B",
+        "tonalRamp": [
+          "#061D20",
+          "#0A3036",
+          "#0F434B",
+          "#135660",
+          "#448089",
+          "#7EA8AE",
+          "#B9CFD3",
+          "#E8EFF0"
+        ]
+      },
+      "oro": {
+        "role": "secondary",
+        "displayName": "Drop Gold",
+        "canonical": "#C9A24E",
+        "tonalRamp": [
+          "#3C3117",
+          "#645127",
+          "#8D7137",
+          "#B59246",
+          "#D4B571",
+          "#E1CC9E",
+          "#EFE3CA",
+          "#FAF6ED"
+        ]
+      },
+      "espuma": {
+        "role": "neutral",
+        "displayName": "Sea Foam",
+        "canonical": "#F5FAFA",
+        "tonalRamp": [
+          "#4A4B4B",
+          "#7A7D7D",
+          "#ACAFAF",
+          "#DCE1E1",
+          "#F7FBFB",
+          "#FAFCFC",
+          "#FCFEFE",
+          "#FEFEFE"
+        ]
+      },
+      "aqua": {
+        "role": "neutral",
+        "displayName": "Pale Aqua",
+        "canonical": "#DDF0F1",
+        "tonalRamp": [
+          "#424848",
+          "#6E7878",
+          "#9BA8A9",
+          "#C7D8D9",
+          "#E4F3F4",
+          "#ECF7F7",
+          "#F5FAFB",
+          "#FCFEFE"
+        ]
+      },
+      "aqua-2": {
+        "role": "neutral",
+        "displayName": "Shallow Aqua",
+        "canonical": "#B9E0E3",
+        "tonalRamp": [
+          "#384344",
+          "#5C7072",
+          "#829D9F",
+          "#A6CACC",
+          "#C7E6E9",
+          "#D8EEF0",
+          "#EAF6F7",
+          "#F8FCFC"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0B3442",
+        "tonalRamp": [
+          "#031014",
+          "#061A21",
+          "#08242E",
+          "#0A2F3B",
+          "#3C5D68",
+          "#798F97",
+          "#B6C2C6",
+          "#E7EBEC"
+        ]
+      },
+      "tinta-suave": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#3D6470",
+        "tonalRamp": [
+          "#121E22",
+          "#1E3238",
+          "#2B464E",
+          "#375A65",
+          "#64838D",
+          "#94AAB0",
+          "#C5D0D4",
+          "#ECF0F1"
+        ]
+      },
+      "sobre-mar": {
+        "role": "neutral",
+        "displayName": "Foam on Marine",
+        "canonical": "#E8F4F5",
+        "tonalRamp": [
+          "#46494A",
+          "#747A7A",
+          "#A2ABAC",
+          "#D1DCDC",
+          "#EDF6F7",
+          "#F2F9FA",
+          "#F8FCFC",
+          "#FDFEFE"
+        ]
+      },
+      "sobre-mar-suave": {
+        "role": "neutral",
+        "displayName": "Quiet Foam on Marine",
+        "canonical": "#B4D3D8",
+        "tonalRamp": [
+          "#363F41",
+          "#5A6A6C",
+          "#7E9497",
+          "#A2BEC2",
+          "#C3DCE0",
+          "#D6E7EA",
+          "#E8F2F3",
+          "#F8FBFB"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Clay Red",
+        "canonical": "#9B2C2C",
+        "tonalRamp": [
+          "#2F0D0D",
+          "#4E1616",
+          "#6C1F1F",
+          "#8C2828",
+          "#AF5656",
+          "#C88B8B",
+          "#E1C0C0",
+          "#F5EAEA"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Community name as h1, white on marine."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings (h2) in Mar on white."
+      },
+      "title": {
+        "displayName": "Title (italic)",
+        "purpose": "Warm asides such as 'Bienvenidos.' and the slogan line."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs, 34 to 36rem wide."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, buttons, link pills, legends."
+      }
+    },
+    "shadows": [
+      {
+        "name": "handed-object",
+        "value": "0 24px 40px -22px rgba(8,42,54,.6), 0 2px 6px rgba(8,42,54,.12)",
+        "purpose": "Gift cover, laid down with a -2deg tilt."
+      },
+      {
+        "name": "button-primary",
+        "value": "0 12px 24px -14px rgba(8,42,54,.8)",
+        "purpose": "Primary pill on white."
+      },
+      {
+        "name": "button-on-marine",
+        "value": "0 10px 28px -12px rgba(0,0,0,.55)",
+        "purpose": "Foam pill on marine; grows on hover."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Button lift on hover (.25s)."
+      },
+      {
+        "name": "wave-drift",
+        "value": "26s linear infinite",
+        "purpose": "The wave drifts; stopped under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "desktop",
+        "value": "960px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action on white, e.g. sending the form.",
+      "html": "<button class=\"ds-btn\">Quiero la guía</button>",
+      "css": ".ds-btn{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:1.05rem;color:#fff;background:var(--mar,#0B3442);border:0;border-radius:999px;padding:1rem 1.5rem;cursor:pointer;box-shadow:0 12px 24px -14px rgba(8,42,54,.8);transition:background .2s,transform .25s cubic-bezier(.16,1,.3,1)}.ds-btn:hover{background:var(--marea,#15606B);transform:translateY(-1px)}.ds-btn:focus-visible{outline:3px solid #B9E0E3;outline-offset:3px}"
+    },
+    {
+      "name": "Button on Marine",
+      "kind": "button",
+      "refersTo": "button-on-marine",
+      "description": "Foam pill on the marine welcome that jumps to the gift.",
+      "html": "<div class=\"ds-mar\"><a class=\"ds-btn-mar\" href=\"#\">Descargá gratis la guía <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 5v14M6 13l6 6 6-6\"/></svg></a></div>",
+      "css": ".ds-mar{background:linear-gradient(170deg,#082A36,#0B3442 45%,#15606B);padding:2rem}.ds-btn-mar{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.4rem;border-radius:999px;background:#F5FAFA;color:#0B3442;font-family:Inter,system-ui,sans-serif;font-weight:600;text-decoration:none;box-shadow:0 10px 28px -12px rgba(0,0,0,.55);transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s}.ds-btn-mar:hover{transform:translateY(-2px);box-shadow:0 16px 32px -14px rgba(0,0,0,.6)}.ds-btn-mar:focus-visible{outline:3px solid #E8F4F5;outline-offset:3px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-text",
+      "description": "Stacked label and field on white.",
+      "html": "<label class=\"ds-label\">Tu correo<input class=\"ds-input\" type=\"email\" placeholder=\"nombre@correo.com\"></label>",
+      "css": ".ds-label{display:grid;gap:.35rem;font-family:Inter,system-ui,sans-serif;font-size:.95rem;font-weight:600;color:#0B3442;max-width:30rem}.ds-input{font:inherit;font-weight:400;color:#0B3442;background:#fff;border:1.5px solid #B9E0E3;border-radius:10px;padding:.85rem 1rem;transition:border-color .2s}.ds-input:hover{border-color:#15606B}.ds-input:focus-visible{outline:3px solid #B9E0E3;outline-offset:3px}"
+    },
+    {
+      "name": "Interest Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Checkbox chip; fills with marine when selected.",
+      "html": "<label class=\"ds-chip\"><input type=\"checkbox\"><span>Salud y detox</span></label> <label class=\"ds-chip\"><input type=\"checkbox\" checked><span>Estudio de los Evangelios</span></label>",
+      "css": ".ds-chip{position:relative;display:inline-block}.ds-chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}.ds-chip span{display:inline-block;padding:.5rem .9rem;border-radius:999px;border:1.5px solid #B9E0E3;background:#fff;font-family:Inter,system-ui,sans-serif;font-size:.92rem;color:#0B3442;transition:background .2s,border-color .2s,color .2s}.ds-chip input:hover+span{border-color:#15606B}.ds-chip input:checked+span{background:#0B3442;border-color:#0B3442;color:#fff}.ds-chip input:focus-visible+span{outline:3px solid #B9E0E3;outline-offset:2px}"
+    },
+    {
+      "name": "Social Link Pill",
+      "kind": "nav",
+      "refersTo": "link-pill",
+      "description": "Link to a community channel.",
+      "html": "<a class=\"ds-red\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"#0B3442\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"17.5\" cy=\"6.5\" r=\".6\"/></svg>Instagram</a>",
+      "css": ".ds-red{display:inline-flex;align-items:center;gap:.55rem;padding:.75rem 1.1rem;border-radius:999px;background:#fff;border:1.5px solid #B9E0E3;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:.95rem;color:#0B3442;transition:border-color .2s,background .2s}.ds-red:hover{border-color:#15606B;background:#DDF0F1}.ds-red:focus-visible{outline:3px solid #B9E0E3;outline-offset:3px}"
+    },
+    {
+      "name": "Confirmation Panel",
+      "kind": "card",
+      "refersTo": "note-panel",
+      "description": "Shown after a successful signup.",
+      "html": "<div class=\"ds-nota\"><h3>¡Listo!</h3><p>Revisá tu correo para confirmar.</p></div>",
+      "css": ".ds-nota{background:#DDF0F1;border-radius:14px;padding:1.25rem 1.4rem;max-width:30rem;font-family:Inter,system-ui,sans-serif;color:#0B3442}.ds-nota h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:1.7rem;margin:0 0 .35rem}.ds-nota p{margin:0}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Water You Arrive At",
+    "overview": "Every page is a body of water. The visitor arrives in deep marine water, where the community greets them in a large, quiet serif. Below (on a phone) or beside it (on a desktop) the water turns clear and white, and that is where something is handed over: a gift, a form, a link. The move from dark to light is the community's own story, from darkness to light, so the palette is not decoration: it is the path.\n\nThe mood is calm, warm and unhurried. It feels like an invitation, not a church and not a marketing funnel. Type carries the identity. The same Cormorant Garamond face used in the community's PDFs sets every heading, so the page and the gift read as one object. The only ornament is a thin drawn wave where the two waters meet, plus the small gold drop mark. There are no stock heroes, no card grids, no icon rows, no gradients on text.",
+    "keyCharacteristics": [
+      "Two waters: drenched marine for welcome, foam white and pale aqua for giving and doing.",
+      "Serif display in large sizes, italic serif for warm asides, Inter for everything functional.",
+      "Pills for every action; soft 10 to 14 px corners for fields and panels.",
+      "One ornament (the wave) and one accent (gold), both used sparingly.",
+      "Mobile first: most visitors arrive on a phone from a reel."
+    ],
+    "rules": [
+      {
+        "name": "The Two Waters Rule",
+        "body": "Welcome and meaning live on marine; actions and forms live on white. A form never sits on marine.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single Gold Rule",
+        "body": "Gold belongs to the drop mark and nothing else: no gold buttons, no gold text, no gold borders.",
+        "section": "colors"
+      },
+      {
+        "name": "The Same Book Rule",
+        "body": "Headings use the same serif as the community's PDFs, so page and gift look like one object. Never swap the display face for a different serif or a sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Handed Object Rule",
+        "body": "Only real objects (a cover, a button) cast a shadow. Panels and sections never float.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do open every page in marine (#082A36 to #15606B) and hand things over on Sea Foam (#F5FAFA).",
+      "Do set headings in Cormorant Garamond 500 and functional text in Inter.",
+      "Do use pills (999px) for every action and choice.",
+      "Do keep text columns at 30 to 40rem.",
+      "Do stop all motion under prefers-reduced-motion."
+    ],
+    "donts": [
+      "Don't put forms or long reading on marine.",
+      "Don't use gold (#C9A24E) outside the drop mark.",
+      "Don't add card grids, stock hero photos with text over them, gradient text or icon rows.",
+      "Don't add a second ornament: the wave is the only one.",
+      "Don't cast shadows on sections or panels; only on handed objects and buttons."
+    ]
+  }
+}
