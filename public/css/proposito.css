@@ -4,6 +4,17 @@
 .capa-in{max-width:68rem;margin:0 auto}
 /* paleta del manual Ikigai (PDF): noche violeta que baja a azul, con brillos violeta y azul */
 .pag-proposito{--noche:#170A33;--indigo:#121446;--hondo:#0E1D5C;--violeta:#8B45F5;--azulado:#2A7BF5}
+/* textos y botones en azul (pedido de Matias): los tokens verde agua de site.css pasan a azul solo en esta pagina */
+.pag-proposito{
+  --abismo:#101C52;--mar:#17267A;--marea:#2C5FD6;
+  --tinta:#16205E;--tinta-suave:#4A5C92;
+  --sobre-mar:#E4EBFF;--sobre-mar-suave:#ADBEF0;
+  --aqua:#E4EBFC;--aqua-2:#C4D2F5;
+}
+.pag-proposito .enviar{background:#2563EB;box-shadow:0 12px 24px -12px rgba(37,99,235,.7)}
+.pag-proposito .enviar:hover{background:#1D4FD0}
+.pag-proposito .ir-regalo{background:#2563EB;color:#fff;box-shadow:0 12px 28px -10px rgba(37,99,235,.75)}
+.pag-proposito .ir-regalo:hover{background:#1D4FD0}
 .azul{
   color:var(--sobre-mar);
   background:
@@ -21,7 +32,7 @@
 .costa svg{position:absolute;bottom:0;width:200%;height:100%;animation:deriva 30s linear infinite}
 .costa .frente{fill:var(--sig,var(--espuma))}
 .costa .linea{fill:none;stroke:var(--linea,rgba(232,244,245,.35));stroke-width:1.2}
-.blanco .costa{--sig:var(--noche);--linea:rgba(21,96,107,.35)}
+.blanco .costa{--sig:var(--noche);--linea:rgba(44,95,214,.35)}
 .blanco .costa svg{animation-duration:36s;animation-direction:reverse}
 @media (prefers-reduced-motion:reduce){.costa svg{animation:none}}
 
@@ -76,7 +87,7 @@ h2{margin-bottom:.6em}
 .recorrido b{font-weight:600;color:var(--tinta)}
 .recorrido span{color:var(--tinta-suave);font-size:.98rem}
 .paginas{position:relative;height:clamp(330px,80vw,470px);width:min(100%,460px);justify-self:center}
-.paginas img{position:absolute;width:56%;height:auto;border-radius:10px;box-shadow:0 26px 44px -24px rgba(8,42,54,.65),0 2px 6px rgba(8,42,54,.14)}
+.paginas img{position:absolute;width:56%;height:auto;border-radius:10px;box-shadow:0 26px 44px -24px rgba(16,28,82,.65),0 2px 6px rgba(16,28,82,.14)}
 .paginas img:nth-child(1){left:0;top:8%;transform:rotate(-6deg)}
 .paginas img:nth-child(2){left:22%;top:0;transform:rotate(1deg);z-index:2}
 .paginas img:nth-child(3){right:0;top:12%;transform:rotate(7deg)}
@@ -102,7 +113,7 @@ h2{margin-bottom:.6em}
 .frase{grid-column:1/-1;margin:clamp(1rem,4vw,2rem) 0 0;font-family:var(--serif);font-style:italic;font-size:clamp(1.7rem,4.6vw,2.6rem);line-height:1.2;color:#fff;max-width:24ch;text-wrap:balance}
 .descarga-grid{display:grid;gap:clamp(1.5rem,4vw,3rem);align-items:center}
 .descarga-tapa{margin:0;justify-self:center;width:min(52vw,230px)}
-.descarga-tapa img{width:100%;height:auto;border-radius:10px;transform:rotate(-3deg);box-shadow:0 30px 50px -26px rgba(8,42,54,.65),0 2px 6px rgba(8,42,54,.14)}
+.descarga-tapa img{width:100%;height:auto;border-radius:10px;transform:rotate(-3deg);box-shadow:0 30px 50px -26px rgba(16,28,82,.65),0 2px 6px rgba(16,28,82,.14)}
 .descarga .regalo-texto{max-width:32rem}
 .descarga .regalo-texto>p{margin:0 0 1.25rem;color:var(--tinta-suave)}
 .descarga .regalo-texto b{color:var(--tinta);font-weight:600}
