@@ -2,14 +2,17 @@
 
 .capa{position:relative;padding:clamp(3.5rem,9vw,6.5rem) clamp(1.25rem,6vw,4.5rem) clamp(4.5rem,11vw,8rem)}
 .capa-in{max-width:68rem;margin:0 auto}
+/* paleta del manual Ikigai (PDF): noche violeta que baja a azul, con brillos violeta y azul */
+.pag-proposito{--noche:#170A33;--indigo:#121446;--hondo:#0E1D5C;--violeta:#8B45F5;--azulado:#2A7BF5}
 .azul{
   color:var(--sobre-mar);
   background:
-    radial-gradient(110% 70% at 90% 0%, rgba(127,211,214,.14), transparent 60%),
-    linear-gradient(172deg,var(--abismo) 0%,var(--mar) 50%,var(--marea) 100%);
+    radial-gradient(70% 55% at 0% 0%, rgba(139,69,245,.55), transparent 70%),
+    radial-gradient(75% 60% at 100% 100%, rgba(42,123,245,.5), transparent 70%),
+    linear-gradient(172deg,var(--noche) 0%,var(--indigo) 55%,var(--hondo) 100%);
 }
 .azul h1,.azul h2{color:#fff}
-.azul ::selection{background:var(--sobre-mar);color:var(--abismo)}
+.azul ::selection{background:var(--sobre-mar);color:var(--noche)}
 .azul :focus-visible{outline-color:var(--sobre-mar)}
 .blanco{background:var(--espuma)}
 
@@ -18,7 +21,7 @@
 .costa svg{position:absolute;bottom:0;width:200%;height:100%;animation:deriva 30s linear infinite}
 .costa .frente{fill:var(--sig,var(--espuma))}
 .costa .linea{fill:none;stroke:var(--linea,rgba(232,244,245,.35));stroke-width:1.2}
-.blanco .costa{--sig:var(--abismo);--linea:rgba(21,96,107,.35)}
+.blanco .costa{--sig:var(--noche);--linea:rgba(21,96,107,.35)}
 .blanco .costa svg{animation-duration:36s;animation-direction:reverse}
 @media (prefers-reduced-motion:reduce){.costa svg{animation:none}}
 
